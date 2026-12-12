@@ -1,18 +1,9 @@
 {
-  "title": "12월 13일 모각코",
-  "when": "2026년 12월 13일(일) 15:30–18:30",
-  "where": "로컬호스트 Web3",
-  "address": "서울 강남구 논현로105길 13, 1층",
-  "map": "https://naver.me/GmpqGxJf",
-  "event": "https://lee3q.github.io/ooo-seed-1213/",
+  "title": "AI와 함께 코딩하기",
+  "notice": "이번 모각코 전에 두 글을 읽어 주세요. AI와 대화를 언제 새로 시작할지, 구현 전에 어떤 조건을 정해 둘지 함께 살펴봅니다.",
   "reading": [
     [1, "첫 번째 글", "AI가 헛소리를 하기 시작할 때", "https://lnkd.in/p/gYFGZAab"],
     [2, "두 번째 글", "요구사항을 하나씩 추가하면 왜 꼬일까?", "https://lnkd.in/p/gp8ay9j3"]
-  ],
-  "prepare": [
-    "아래 두 글을 읽고, AI와 작업할 때 같은 실수가 반복됐던 순간을 떠올려 보세요.",
-    "만들고 싶은 것과 어디까지 만들면 성공일지 한 문장씩 생각해 오세요.",
-    "노트북과 충전기를 챙기고 디스코드 접속을 확인해 주세요."
   ],
   "courses": [
     ["인프런 온라인 강의", "코딩 몰라도 괜찮아요! AI한테 일 시키는 Codex 입문 · 1기 수강생용", "https://www.inflearn.com/course/no-coding-experience-1?cid=345773"],

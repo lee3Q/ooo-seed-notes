@@ -29,10 +29,8 @@ for number, label, caption, url in data["reading"]:
     <div class="source">LinkedIn 원문<br>{link(url, url)}</div></article>""")
 
 page = Template(Path("layout.html").read_text()).substitute(
-    title=escape(data["title"]), when=escape(data["when"]), where=escape(data["where"]),
-    address=escape(data["address"]), map=link(data["map"],"네이버 지도"),
-    event=link(data["event"],"일정과 현장 안내"), nav="".join(nav), cards="".join(cards),
-    prepare="".join(f"<li>{escape(line)}</li>" for line in data["prepare"]),
+    title=escape(data["title"]), notice=escape(data["notice"]),
+    nav="".join(nav), cards="".join(cards),
     posts="".join(posts), **{k:resources(data[k]) for k in ("slides","courses","channels")})
 assert "discord.gg/" not in page
 Path("docs/index.html").write_text(page)
