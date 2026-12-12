@@ -1,10 +1,67 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OOO Seed 작업 노트 · AI와 함께 코딩하기</title>
-<meta name="description" content="AI와의 대화가 길어질 때, 요구사항을 하나씩 추가할 때. Sanggyu Lee의 작업 노트 두 편을 읽어보세요.">
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OOO Seed 1기 · 공지와 작업 노트</title>
+<meta name="description" content="12월 13일 모각코 · 이번 모임 준비사항, 사전 읽기, 강의와 회차별 발표자료, 디스코드 채널을 한곳에서 확인하세요.">
 <style>
-*{box-sizing:border-box}html{scroll-padding-top:90px}body{margin:0;color:#202526;background:#fcfdfb;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all;overflow-wrap:anywhere}header{position:sticky;top:0;background:#fcfdfbfa;border-bottom:1px solid #dde2dc;z-index:1}nav,main,footer{max-width:760px;margin:auto;padding:0 26px}nav{display:flex;align-items:center;height:72px;gap:22px;font-size:15px}b{margin-right:auto;letter-spacing:-.04em;font-size:18px}b i{display:inline-block;width:16px;height:16px;border:3px solid #067354;border-radius:100%;margin-right:-3px}nav a,footer a{text-decoration:none;color:#505953}nav a.active{color:#00674c;font-weight:750;box-shadow:0 3px #007753;padding:6px 0}progress{position:absolute;bottom:-1px;width:100%;height:3px;appearance:none;border:0;background:none}progress::-webkit-progress-bar{background:none}progress::-webkit-progress-value{background:#008461}article{padding:64px 0 84px}article+article{border-top:2px solid #253d34}small{font:bold 14px monospace;letter-spacing:.08em;color:#017454}h1{font-size:clamp(32px,4vw,46px);line-height:1.28;letter-spacing:-.055em;margin:18px 0 24px}.author{font-size:15px;color:#56615c;border-bottom:1px solid #dce4df;padding-bottom:30px;margin-bottom:16px}.body{white-space:pre-wrap;font-size:1.205rem;letter-spacing:-.018em;line-height:1.92}a{color:#00684f;text-underline-offset:4px}footer{padding-bottom:72px}footer a{color:#00684f} @media(max-width:580px){nav,main,footer{padding-inline:20px}nav{gap:15px;height:60px;font-size:14px}article{padding:40px 0 60px}.body{font-size:1.08rem;line-height:1.87}b{font-size:16px}}
-</style>
-<header><nav><b><i></i><i></i><i></i>　작업 노트</b><a href="#post-1">대화 길이</a><a href="#post-2">요구사항</a></nav><progress value="0" max="1" aria-label="읽은 분량"></progress></header>
-<main><article id="post-1"><small>OOO SEED　/　01</small><h1>AI가 헛소리를 하기 시작할 때</h1><div class="author">Sanggyu Lee　 ·　 <a href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">LinkedIn 원문</a></div><div class="body">
+*{box-sizing:border-box}
+html{scroll-padding-top:88px}
+body{margin:0;color:#1d2925;background:#fcfdfb;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.02em;line-height:1.65}
+header{position:sticky;top:0;background:#fcfdfbfa;border-bottom:1px solid #dde2dc;z-index:1}
+nav,main,footer{max-width:760px;margin:auto;padding:0 24px}
+nav{display:flex;align-items:center;height:68px;gap:26px;font-size:16px}
+nav a{text-decoration:none;color:#43544d;padding:9px 0}
+nav a[aria-current]{color:#00674c;font-weight:750;box-shadow:0 3px #007753}
+nav a:first-child{margin-right:auto}
+i{display:inline-block;width:16px;height:16px;border:3px solid #067354;border-radius:100%;margin-right:-3px}
+i:last-child{margin-right:10px}
+progress{position:absolute;bottom:-1px;width:100%;height:3px;appearance:none;border:0;background:none}
+progress::-webkit-progress-bar{background:none}progress::-webkit-progress-value{background:#008461}
+article,section{padding:54px 0 64px;border-bottom:1px solid #cddbd3}
+small,.read span{font-size:.95rem;font-weight:720;color:#017454}
+h1,h2{font-size:clamp(30px,4vw,42px);line-height:1.3;letter-spacing:-.05em;margin:12px 0 20px}
+h3{margin:34px 0 10px;font-size:1.35rem}
+.author{font-size:15px;color:#56615c;border-bottom:1px solid #dce4df;padding-bottom:26px}
+.body{white-space:pre-wrap;font-size:1.205rem;line-height:1.92}
+a{color:#00684f;text-underline-offset:4px}
+p{margin:8px 0;color:#43544d}
+.actions{display:flex;flex-wrap:wrap;gap:20px;margin:14px 0 28px}
+ul{padding-left:1.25em;margin:8px 0 22px}
+li{margin:6px 0}li::marker{color:#007753}
+.read,.resource{display:flex;align-items:baseline;gap:20px;text-decoration:none;color:#192c24;padding:16px 0;border-bottom:1px solid #d6e0da}
+.read{background:#e6f4ec;border:0;border-radius:10px;margin:9px 0;padding:16px 20px;font-size:1.08rem}
+.read span,.resource strong{flex:none}
+.resource strong{min-width:165px;color:#00684f}
+.resource span{color:#495b53}
+.read:hover,.resource:hover{background:#d9efe5}
+.source{padding:18px 22px;margin-top:34px;border-left:3px solid #008461;background:#eef5f0;font-size:1rem}
+footer{padding-block:40px 72px;display:flex;gap:24px}
+@media(max-width:580px){
+nav,main,footer{padding-inline:18px}nav{gap:0;justify-content:space-between;height:58px;font-size:.89rem}
+nav a:first-child{margin:0}i{display:none}
+article,section{padding:32px 0 44px}.body{font-size:1.08rem;line-height:1.87}
+.read,.resource{display:block}.read{padding:13px 16px}.read span,.resource span{display:block;font-size:.93rem}
+h3{margin-top:28px}.actions{font-size:.96rem}footer{gap:16px}
+}
+</style></head><body>
+<header><nav aria-label="바로가기"><a href="#notice"><i></i><i></i><i></i>공지</a><a href="#post-1">첫 번째 글</a><a href="#post-2">두 번째 글</a><a href="#resources">자료실</a></nav>
+<progress value="0" max="1" aria-label="읽은 분량"></progress></header>
+<main>
+<section id="notice">
+<small>OOO Seed 1기　/　이번 모임</small>
+<h1>12월 13일 모각코</h1>
+<strong>2026년 12월 13일(일) 15:30–18:30</strong>
+<p>로컬호스트 Web3 · 서울 강남구 논현로105길 13, 1층</p>
+<div class="actions"><a class="" href="https://naver.me/GmpqGxJf" target="_blank" rel="noopener">네이버 지도</a> <a class="" href="https://lee3q.github.io/ooo-seed-1213/" target="_blank" rel="noopener">일정과 현장 안내</a> <a href="#discord">디스코드 채널</a></div>
+<h3>오기 전에 준비해 주세요</h3>
+<ul><li>아래 두 글을 읽고, AI와 작업할 때 같은 실수가 반복됐던 순간을 떠올려 보세요.</li><li>만들고 싶은 것과 어디까지 만들면 성공일지 한 문장씩 생각해 오세요.</li><li>노트북과 충전기를 챙기고 디스코드 접속을 확인해 주세요.</li></ul>
+<a class="read" href="#post-1"><span>첫 번째 글</span><strong>AI가 헛소리를 하기 시작할 때</strong></a><a class="read" href="#post-2"><span>두 번째 글</span><strong>요구사항을 하나씩 추가하면 왜 꼬일까?</strong></a>
+<p><a href="#resources">온라인 강의와 지난 발표자료 보기</a></p>
+</section>
+<article id="post-1">
+    <small>첫 번째 글</small><h2>AI가 헛소리를 하기 시작할 때</h2>
+    <div class="author">Sanggyu Lee　 ·　 <a class="" href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">LinkedIn 원문</a></div>
+    <div class="body">
 처음엔 기가 막히게 잘 뽑다가, 대화가 길어지면 갑자기 헛소리를 시작합니다. AI 쓰면서 한 번쯤 겪어보셨을 겁니다. 
 실무에서는 이걸 스마트 존(Smart Zone)과 덤 존(Dumb Zone)이라고 부릅니다. 초반엔 똑똑하게 일하다가, 컨텍스트가 어느 선을 넘기는 순간 지능이 뚝 떨어지는 구간이 온다는 뜻입니다. 그런데 도대체 어디까지가 스마트 존이고, 언제 세션을 초기화해야 할지 감을 잡기 어렵습니다.
 
@@ -30,13 +87,17 @@ Ouroboros는 긴 채팅방 하나에서 에이전트 혼자 모든 일을 끌고
 헛소리를 하기 시작할 때는, 들어주지 말고 끊고 새로 시작하세요.
 
 참고 자료
-Context Length Alone Hurts LLM Performance Despite Perfect Retrieval (EMNLP 2025): <a href="https://lnkd.in/eebgf7Wb" target="_blank" rel="noopener">https://lnkd.in/eebgf7Wb</a>
+Context Length Alone Hurts LLM Performance Despite Perfect Retrieval (EMNLP 2025): <a class="" href="https://lnkd.in/eebgf7Wb" target="_blank" rel="noopener">https://lnkd.in/eebgf7Wb</a>
 
-Context Rot (Chroma, 2025): <a href="https://lnkd.in/ebeXhKrn" target="_blank" rel="noopener">https://lnkd.in/ebeXhKrn</a>
+Context Rot (Chroma, 2025): <a class="" href="https://lnkd.in/ebeXhKrn" target="_blank" rel="noopener">https://lnkd.in/ebeXhKrn</a>
 
-Long-Context Isn&#x27;t the Answer (HumanLayer, 2026): <a href="https://lnkd.in/e3mexk4W" target="_blank" rel="noopener">https://lnkd.in/e3mexk4W</a>
+Long-Context Isn&#x27;t the Answer (HumanLayer, 2026): <a class="" href="https://lnkd.in/e3mexk4W" target="_blank" rel="noopener">https://lnkd.in/e3mexk4W</a>
 
-Ouroboros: <a href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div></article><article id="post-2"><small>OOO SEED　/　02</small><h1>AI와 작업하다 보면 계속 고민하고, 수정하고, 추가 프롬프트를 입력하게 된다.</h1><div class="author">Sanggyu Lee　 ·　 <a href="https://lnkd.in/p/gp8ay9j3" target="_blank" rel="noopener">LinkedIn 원문</a></div><div class="body">그런데 대화가 이어질수록 AI는 점점 멍청하고 답답하게 군다.
+Ouroboros: <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div>
+    <div class="source">LinkedIn 원문<br><a class="" href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">https://lnkd.in/p/gYFGZAab</a></div></article><article id="post-2">
+    <small>두 번째 글</small><h2>AI와 작업하다 보면 계속 고민하고, 수정하고, 추가 프롬프트를 입력하게 된다.</h2>
+    <div class="author">Sanggyu Lee　 ·　 <a class="" href="https://lnkd.in/p/gp8ay9j3" target="_blank" rel="noopener">LinkedIn 원문</a></div>
+    <div class="body">그런데 대화가 이어질수록 AI는 점점 멍청하고 답답하게 군다.
 
 “회의록을 정리해주는 도구를 만들어줘.”
 
@@ -78,7 +139,7 @@ Microsoft Research와 Salesforce Research가 이 문제를 연구했다.
 
 “한 번 길을 잘못 들면 좀처럼 회복하지 못한다.”
 
-얼마 전 대화가 길어지면 AI가 멍청해지는 현상에 대해 글을 썼다. (<a href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">https://lnkd.in/p/gYFGZAab</a>)
+얼마 전 대화가 길어지면 AI가 멍청해지는 현상에 대해 글을 썼다. (<a class="" href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">https://lnkd.in/p/gYFGZAab</a>)
 이번에는 대화가 길어졌는지 따질 필요도 없다. 단 몇 마디를 주고받는 사이에도 충분히 꼬인다.
 
 그럼 처음부터 요구사항을 전부 정리해서 주면 되지 않나 싶을 수 있지만, 나도 내가 뭘 원하는지 잘 몰라서 AI와 대화하는 경우가 허다하다. 얘기를 나누다 보면 생각이 정리되고, 처음에는 미처 고려하지 못했던 조건들도 생긴다. 애초에 AI를 사용하는 이유 중 하나다.
@@ -105,13 +166,32 @@ Interview 단계에서는 AI가 요구사항의 모호성을 평가하며 부족
 
 참고자료
 
-Microsoft Research &amp; Salesforce Research의 멀티턴 대화 성능 저하 연구 <a href="https://lnkd.in/gRZ6_GZF" target="_blank" rel="noopener">https://lnkd.in/gRZ6_GZF</a>
+Microsoft Research &amp; Salesforce Research의 멀티턴 대화 성능 저하 연구 <a class="" href="https://lnkd.in/gRZ6_GZF" target="_blank" rel="noopener">https://lnkd.in/gRZ6_GZF</a>
 
-ICLR 2026 발표 논문 LLMs Get Lost in Multi-Turn Conversation <a href="https://lnkd.in/gxHm9vtb" target="_blank" rel="noopener">https://lnkd.in/gxHm9vtb</a>
+ICLR 2026 발표 논문 LLMs Get Lost in Multi-Turn Conversation <a class="" href="https://lnkd.in/gxHm9vtb" target="_blank" rel="noopener">https://lnkd.in/gxHm9vtb</a>
 
-Anthropic의 인터뷰 및 작업 명세서 작성 활용 가이드 <a href="https://lnkd.in/gpsUgg2T" target="_blank" rel="noopener">https://lnkd.in/gpsUgg2T</a>
+Anthropic의 인터뷰 및 작업 명세서 작성 활용 가이드 <a class="" href="https://lnkd.in/gpsUgg2T" target="_blank" rel="noopener">https://lnkd.in/gpsUgg2T</a>
 
-OpenAI의 Codex Plan Mode 활용 가이드 <a href="https://lnkd.in/gts4gXws" target="_blank" rel="noopener">https://lnkd.in/gts4gXws</a>
+OpenAI의 Codex Plan Mode 활용 가이드 <a class="" href="https://lnkd.in/gts4gXws" target="_blank" rel="noopener">https://lnkd.in/gts4gXws</a>
 
-Ouroboros의 Interview, Seed, Run 실행 구조 <a href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div></article></main><footer><a href="#post-1">처음으로 돌아가기</a></footer>
-<script>function update(){let second=document.querySelector('#post-2').getBoundingClientRect().top<=110;document.querySelectorAll('nav a').forEach((a,i)=>a.classList.toggle('active',i===Number(second)));document.querySelector('progress').value=scrollY/(document.documentElement.scrollHeight-innerHeight)}addEventListener('scroll',update);update()</script></html>
+Ouroboros의 Interview, Seed, Run 실행 구조 <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div>
+    <div class="source">LinkedIn 원문<br><a class="" href="https://lnkd.in/p/gp8ay9j3" target="_blank" rel="noopener">https://lnkd.in/p/gp8ay9j3</a></div></article>
+<section id="resources">
+<small>OOO Seed 1기</small><h2>자료실</h2>
+<h3>온라인 강의</h3><a class="resource" href="https://www.inflearn.com/course/no-coding-experience-1?cid=345773" target="_blank" rel="noopener"><strong>인프런 온라인 강의</strong><span>코딩 몰라도 괜찮아요! AI한테 일 시키는 Codex 입문 · 1기 수강생용</span></a><a class="resource" href="https://youtube.com/playlist?list=PLFcOiKbULbjg&amp;si=tXM1VmkGyLISsQmJ" target="_blank" rel="noopener"><strong>에이전트 강의</strong><span>AI Agent Engineering 101 (2026 가을) · YouTube</span></a>
+<h3>지난 발표자료</h3><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1571773190445862972" target="_blank" rel="noopener"><strong>1회차 발표자료</strong><span>디스코드에서 보기</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1576488002379710495" target="_blank" rel="noopener"><strong>2회차 발표자료</strong><span>디스코드에서 보기</span></a>
+<h3 id="discord">디스코드 채널</h3>
+<p>가입은 1기 카카오톡 공지의 초대 링크를 이용해 주세요. 가입 후에도 Seed 채널이 보이지 않으면 운영진에게 알려주세요.</p>
+<a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099" target="_blank" rel="noopener"><strong>#seed-공지</strong><span>운영 공지와 공유 자료를 확인하세요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126753838501968" target="_blank" rel="noopener"><strong>#seed-자기소개</strong><span>자기소개를 남겨 주세요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126840882761728" target="_blank" rel="noopener"><strong>#seed-자유</strong><span>관심사나 작업 이야기를 나눠요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126856548622467" target="_blank" rel="noopener"><strong>#seed-질문 및 답변</strong><span>질문을 남기거나 아는 내용에 답해 주세요. 운영진도 함께 답합니다.</span></a>
+</section>
+</main>
+<footer><a href="#notice">처음으로 돌아가기</a><a href="#post-1">첫 번째 글</a><a href="#post-2">두 번째 글</a></footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+function update(){
+ const current=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=105).pop()||links[0];
+ for(const a of links){if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}
+ document.querySelector('progress').value=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)
+}
+addEventListener('scroll',update);addEventListener('resize',update);update()
+</script></body></html>
