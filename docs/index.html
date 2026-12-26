@@ -2,7 +2,7 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OOO Seed 1기 · 공지와 작업 노트</title>
-<meta name="description" content="AI와 함께 코딩하기 · 사전 읽기, 강의와 회차별 발표자료, 디스코드 채널을 한곳에서 확인하세요.">
+<meta name="description" content="루프 엔지니어링 · 사전 읽기, 강의와 회차별 발표자료, 디스코드 채널을 한곳에서 확인하세요.">
 <style>
 *{box-sizing:border-box}
 html{scroll-padding-top:88px}
@@ -44,16 +44,18 @@ article,section{padding:32px 0 44px}.body{font-size:1.08rem;line-height:1.87}
 h3{margin-top:28px}.actions{font-size:.96rem}footer{gap:16px}
 }
 </style></head><body>
-<header><nav aria-label="바로가기"><a href="#notice"><i></i><i></i><i></i>공지</a><a href="#post-1">첫 번째 글</a><a href="#post-2">두 번째 글</a><a href="#resources">자료실</a></nav>
+<header><nav aria-label="바로가기"><a href="#notice"><i></i><i></i><i></i>공지</a><a href="#prep">예습</a><a href="#past">지난 모각코</a><a href="#resources">자료실</a></nav>
 <progress value="0" max="1" aria-label="읽은 분량"></progress></header>
 <main>
 <section id="notice">
 <small>OOO Seed 1기　/　사전 읽기</small>
-<h1>AI와 함께 코딩하기</h1>
-<p>이번 모각코 전에 두 글을 읽어 주세요. AI와 대화를 언제 새로 시작할지, 구현 전에 어떤 조건을 정해 둘지 함께 살펴봅니다.</p>
-<a class="read" href="#post-1"><span>첫 번째 글</span><strong>AI가 헛소리를 하기 시작할 때</strong></a><a class="read" href="#post-2"><span>두 번째 글</span><strong>요구사항을 하나씩 추가하면 왜 꼬일까?</strong></a>
+<h1>루프 엔지니어링</h1>
+<p>최근에 AI에게 맡겼다가 결국 내가 다시 손본 일이 있나요? 12월 27일에는 각자 풀고 싶은 문제 하나를 골라, 평소 어떤 기준으로 고치는지 AI와 함께 작업하는 과정에 넣어 봅니다.</p>
+<a class="read" id="prep" href="loop/"><span>12.27</span><strong>예습하기 · 루프는 어떻게 돌까요? ↗</strong></a>
+<a class="read" href="https://lee3q.github.io/ooo-seed-1213/"><span>12.13</span><strong>지난 모각코 · 현장 안내와 발표 다시 보기 ↗</strong></a>
 <div class="actions"><a href="#resources">강의와 지난 발표자료</a><a href="#discord">디스코드 채널</a></div>
 </section>
+<section id="past"><small>12.13　/　지난 모각코</small><h2>AI와 함께 코딩하기</h2><a class="read" href="#post-1"><span>첫 번째 글</span><strong>AI가 헛소리를 하기 시작할 때</strong></a><a class="read" href="#post-2"><span>두 번째 글</span><strong>요구사항을 하나씩 추가하면 왜 꼬일까?</strong></a></section>
 <article id="post-1">
     <small>첫 번째 글</small><h2>AI가 헛소리를 하기 시작할 때</h2>
     <div class="author">Sanggyu Lee　 ·　 <a class="" href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">LinkedIn 원문</a></div>
@@ -89,7 +91,8 @@ Context Rot (Chroma, 2025): <a class="" href="https://lnkd.in/ebeXhKrn" target="
 
 Long-Context Isn&#x27;t the Answer (HumanLayer, 2026): <a class="" href="https://lnkd.in/e3mexk4W" target="_blank" rel="noopener">https://lnkd.in/e3mexk4W</a>
 
-Ouroboros: <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div>
+Ouroboros: <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a>
+</div>
     <div class="source">LinkedIn 원문<br><a class="" href="https://lnkd.in/p/gYFGZAab" target="_blank" rel="noopener">https://lnkd.in/p/gYFGZAab</a></div></article><article id="post-2">
     <small>두 번째 글</small><h2>AI와 작업하다 보면 계속 고민하고, 수정하고, 추가 프롬프트를 입력하게 된다.</h2>
     <div class="author">Sanggyu Lee　 ·　 <a class="" href="https://lnkd.in/p/gp8ay9j3" target="_blank" rel="noopener">LinkedIn 원문</a></div>
@@ -170,12 +173,13 @@ Anthropic의 인터뷰 및 작업 명세서 작성 활용 가이드 <a class="" 
 
 OpenAI의 Codex Plan Mode 활용 가이드 <a class="" href="https://lnkd.in/gts4gXws" target="_blank" rel="noopener">https://lnkd.in/gts4gXws</a>
 
-Ouroboros의 Interview, Seed, Run 실행 구조 <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a></div>
+Ouroboros의 Interview, Seed, Run 실행 구조 <a class="" href="https://lnkd.in/evQRHupT" target="_blank" rel="noopener">https://lnkd.in/evQRHupT</a>
+</div>
     <div class="source">LinkedIn 원문<br><a class="" href="https://lnkd.in/p/gp8ay9j3" target="_blank" rel="noopener">https://lnkd.in/p/gp8ay9j3</a></div></article>
 <section id="resources">
 <small>OOO Seed 1기</small><h2>자료실</h2>
 <h3>온라인 강의</h3><a class="resource" href="https://www.inflearn.com/course/no-coding-experience-1?cid=345773" target="_blank" rel="noopener"><strong>인프런 온라인 강의</strong><span>코딩 몰라도 괜찮아요! AI한테 일 시키는 Codex 입문 · 1기 수강생용</span></a><a class="resource" href="https://youtube.com/playlist?list=PLFcOiKbULbjg&amp;si=tXM1VmkGyLISsQmJ" target="_blank" rel="noopener"><strong>에이전트 강의</strong><span>AI Agent Engineering 101 (2026 가을) · YouTube</span></a>
-<h3>지난 발표자료</h3><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1571773190445862972" target="_blank" rel="noopener"><strong>1회차 발표자료</strong><span>디스코드에서 보기</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1576488002379710495" target="_blank" rel="noopener"><strong>2회차 발표자료</strong><span>디스코드에서 보기</span></a>
+<h3>지난 발표자료</h3><a class="resource" href="https://lee3q.github.io/ooo-seed-1213/#slide-1" target="_blank" rel="noopener"><strong>12월 13일 모각코 · 발표 다시 보기</strong><span>컨텍스트 관리와 스펙·구현 분리</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1571773190445862972" target="_blank" rel="noopener"><strong>1회차 발표자료</strong><span>디스코드에서 보기</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099/1576488002379710495" target="_blank" rel="noopener"><strong>2회차 발표자료</strong><span>디스코드에서 보기</span></a>
 <h3 id="discord">디스코드 채널</h3>
 <p>가입은 1기 카카오톡 공지의 초대 링크를 이용해 주세요. 가입 후에도 Seed 채널이 보이지 않으면 운영진에게 알려주세요.</p>
 <a class="resource" href="https://discord.com/channels/1479679027777376369/1569975680077398099" target="_blank" rel="noopener"><strong>#seed-공지</strong><span>운영 공지와 공유 자료를 확인하세요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126753838501968" target="_blank" rel="noopener"><strong>#seed-자기소개</strong><span>자기소개를 남겨 주세요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126840882761728" target="_blank" rel="noopener"><strong>#seed-자유</strong><span>관심사나 작업 이야기를 나눠요.</span></a><a class="resource" href="https://discord.com/channels/1479679027777376369/1575126856548622467" target="_blank" rel="noopener"><strong>#seed-질문 및 답변</strong><span>질문을 남기거나 아는 내용에 답해 주세요. 운영진도 함께 답합니다.</span></a>
