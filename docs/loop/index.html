@@ -1,5 +1,5 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>루프 엔지니어링 · OOO Seed 12.27</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#101411;color:#f5f6ee;font:17px/1.75 system-ui,sans-serif;word-break:keep-all}main{max-width:790px;margin:auto;padding:24px 6vw 65px}a,small,b{color:#c1fa77}nav{display:flex;justify-content:space-between;font-size:14px}header{padding:70px 0 36px}h1{font-size:clamp(34px,6vw,61px);line-height:1.18;letter-spacing:-.055em;margin:18px 0 30px}h2{letter-spacing:-.04em;line-height:1.4}p{color:#d2d8d0}section,details{border-top:1px solid #40473f;padding:21px 0}summary{font-size:21px;cursor:pointer;font-weight:700}summary b{display:inline-block;min-width:110px;font:17px monospace}aside{background:#c1fa77;color:#101411;padding:24px;border-radius:16px;margin:28px 0}aside h2{margin-top:0}footer{margin-top:40px;font-size:15px}h3{margin:0}h3 b{display:inline-block;min-width:120px;font:18px monospace}section p{margin:8px 0 0}header{padding:42px 0 20px}h1{font-size:clamp(30px,6vw,49px)}figure{max-width:460px;margin:24px auto 0}svg{display:block;width:100%}strong,li::marker{color:#c1fa77}ol{padding-left:1.5em}li{padding:5px 0}#prepare h3{margin-top:28px}</style>
+<style>*{box-sizing:border-box}body{margin:0;background:#101411;color:#f5f6ee;font:17px/1.75 system-ui,sans-serif;word-break:keep-all}main{max-width:790px;margin:auto;padding:24px 6vw 65px}a,small,b{color:#c1fa77}nav{display:flex;justify-content:space-between;font-size:14px}header{padding:70px 0 36px}h1{font-size:clamp(34px,6vw,61px);line-height:1.18;letter-spacing:-.055em;margin:18px 0 30px}h2{letter-spacing:-.04em;line-height:1.4}p{color:#d2d8d0}section,details{border-top:1px solid #40473f;padding:21px 0}summary{font-size:21px;cursor:pointer;font-weight:700}summary b{display:inline-block;min-width:110px;font:17px monospace}aside{background:#c1fa77;color:#101411;padding:24px;border-radius:16px;margin:28px 0}aside h2{margin-top:0}footer{margin-top:40px;font-size:15px}h3{margin:0}h3 b{display:inline-block;min-width:120px;font:18px monospace}section p{margin:8px 0 0}header{padding:42px 0 20px}h1{font-size:clamp(30px,6vw,49px)}figure{max-width:460px;margin:24px auto 0}svg{display:block;width:100%}strong,li::marker{color:#c1fa77}ol{padding-left:1.5em}li{padding:5px 0}#prepare h3{margin-top:28px}#papers h3{margin-top:26px;font-size:1rem}#papers a{text-underline-offset:4px}</style>
 <main><nav><a href="../">← OOO Seed 1기</a><a href="#prepare">실습 준비 ↓</a></nav>
 <header><small>루프 엔지니어링</small><h1>루프란 무엇인가요?</h1>
 <p>루프는 한 번의 실행에서 얻은 정보를 다음 실행에 반영하는 반복 구조입니다. 루프를 설계할 때는 무엇을 기록하고, 어디를 고치고, 어떤 기준으로 변경을 받아들일지 정합니다.</p>
@@ -11,7 +11,7 @@
 <g text-anchor="middle" font-size="14" fill="#edf5ef">
 <g transform="translate(180 34)"><rect x="-50" y="-28" width="100" height="56" rx="13" fill="#1c261f" stroke="#47574c"/><text y="-4" font-size="17" font-weight="700" fill="#c1fa77">Run</text><text y="17">실행</text></g><g transform="translate(302 123)"><rect x="-50" y="-28" width="100" height="56" rx="13" fill="#1c261f" stroke="#47574c"/><text y="-4" font-size="17" font-weight="700" fill="#c1fa77">Trace</text><text y="17">기록</text></g><g transform="translate(245 244)"><rect x="-50" y="-28" width="100" height="56" rx="13" fill="#1c261f" stroke="#47574c"/><text y="-4" font-size="17" font-weight="700" fill="#c1fa77">Judge</text><text y="17">평가</text></g><g transform="translate(114 244)"><rect x="-50" y="-28" width="100" height="56" rx="13" fill="#1c261f" stroke="#47574c"/><text y="-4" font-size="17" font-weight="700" fill="#c1fa77">Edit</text><text y="17">수정</text></g><g transform="translate(57 123)"><rect x="-50" y="-28" width="100" height="56" rx="13" fill="#1c261f" stroke="#c1fa77"/><text y="-4" font-size="17" font-weight="700" fill="#c1fa77">Gate</text><text y="17">채택 여부 결정</text></g>
 <text x="59" y="21">다음 실행</text></g></svg></figure></header>
-<section><h3><b>01 Run</b>실행</h3><p>AI에게 작업을 맡깁니다. 이전에 수행한 작업의 기록이 있다면 그 실행부터 살펴봐도 됩니다.</p></section>
+<section><h3><b>01 Run</b>실행</h3><p>AI에게 작업을 맡깁니다.</p></section>
 <section><h3><b>02 Trace</b>기록</h3><p>작업 과정과 결과를 기록합니다. 어떤 요청을 받았고, 어떤 도구를 호출해 무슨 정보를 얻었으며, 최종 결과가 어땠는지 남깁니다.</p></section>
 <section><h3><b>03 Judge</b>평가</h3><p>기록을 보고 기대한 결과와 실제 결과가 어디서 달라졌는지 확인합니다. 원인을 추정하고 무엇을 바꿔 볼지 정합니다.</p></section>
 <section><h3><b>04 Edit</b>수정</h3><p>앞에서 정한 부분을 고칩니다. 목표에 따라 이번 결과물을 직접 고치거나 다음에도 사용할 지시문이나 작업 절차를 바꿉니다.</p></section>
@@ -27,4 +27,13 @@
 </section>
 <section><h2>가져오실 것</h2>
 <p><strong>본인의 업무에서 루프를 적용해 직접 해결하고 싶은 일 한 가지를 가져와 주세요.</strong> 어떤 점이 어렵고 어떻게 달라지면 좋을지 생각해 오시면 됩니다. 루프는 현장에서 함께 설계합니다.</p>
-<p>노트북과 평소 사용하는 AI 도구를 준비해 주세요. 이전 작업 기록이나 직접 고친 결과물이 있다면 민감한 내용을 가리고 가져오셔도 좋습니다. 미리 제출할 자료는 없습니다.</p></section><footer>12월 27일 (일)　14:00–17:00　뷰티셀렉션<br>서울특별시 강남구 테헤란로 311, 아남타워 5층<br><a href="../">시드 공지로 돌아가기</a></footer></main></html>
+<p>노트북과 평소 사용하는 AI 도구를 준비해 주세요. 이전 작업 기록이나 직접 고친 결과물이 있다면 민감한 내용을 가리고 가져오셔도 좋습니다. 미리 제출할 자료는 없습니다.</p></section><section id="papers"><small>선택 읽기</small>
+<h2>루프를 더 공부하고 싶다면</h2>
+<p>실습 전에 읽어 오실 필요는 없습니다. 각 논문에서 다룬 방법을 이번 강의의 다섯 단계와 연결해 소개합니다.</p>
+<h3><a href="https://arxiv.org/abs/2605.23904">SkillOpt ↗</a> · Run → Gate</h3>
+<p>스킬을 고친 뒤 정말 나아졌는지 어떻게 알까요? 작업을 실행하고 평가한 기록을 바탕으로 스킬 문서를 조금씩 수정합니다. 따로 남겨 둔 검증 과제에서 기존보다 점수가 높아질 때만 수정안을 채택합니다.</p>
+<h3><a href="https://arxiv.org/abs/2507.19457">GEPA ↗</a> · Trace → Judge → Edit</h3>
+<p>실패한 기록에서 프롬프트를 고칠 단서를 어떻게 찾을까요? AI가 어떤 도구를 호출했고 어떤 결과를 받았는지 살펴 문제의 원인을 추정하고, 여러 프롬프트 수정안을 만들어 시험합니다.</p>
+<h3><a href="https://arxiv.org/abs/2601.17223">VPRM ↗</a> · Judge</h3>
+<p>최종 답이 맞더라도 중간 판단이 틀렸다면 어떻게 알아낼까요? 이 연구는 의학 연구의 편향 위험을 평가할 때 각 단계의 판단이 지침에 맞는지 코드로 확인하고, 그 결과를 강화학습에 활용합니다.</p>
+</section><footer>12월 27일 (일)　14:00–17:00　뷰티셀렉션<br>서울특별시 강남구 테헤란로 311, 아남타워 5층<br><a href="../">시드 공지로 돌아가기</a></footer></main></html>
